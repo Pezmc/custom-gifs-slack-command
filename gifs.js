@@ -181,7 +181,7 @@ module.exports = class Gifs {
     log.info(`Good matches for ${searchTerm}: ${goodMatches.length}`)
 
     // Grab the top results
-    const bestMatches = matches.splice(0, 3)
+    const bestMatches = goodMatches.slice(0, 3)
 
     // Keep adding extra matches if the score is the same
     let index = bestMatches.length
