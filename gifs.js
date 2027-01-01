@@ -91,7 +91,8 @@ const loadGifs = async (gifsServer) => {
   } catch (error) {
     log.fatal(error)
     throw new Error(
-      `Request to ${metaURL} failed, please check your server path`
+      `Request to ${metaURL} failed, please check your server path`,
+      { cause: error }
     )
   }
 
